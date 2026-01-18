@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container" id="accueil">
+        <!-- Navigation haut -->
+        <nav class="navbar">
+            <a href="#accueil">ACCUEIL</a>
+            <a href="#portfolio">PORTFOLIO</a>
+            <div class="logo"></div>
+            <a href="contact.html">CONTACT</a>
+            <a href="#" id="darkBtn" onclick="toggleDark()">DARK</a>
+        </nav>
+
+        <!-- Section Hero avec cercle -->
+        <section class="hero">
+            <div class="circle"></div>
+            <div class="hero-text">
+                <h1>Lény Le Cam</h1>
+                <p>Etudiant à l'IIM Digital School</p>
+            </div>
+        </section>
+
+        <!-- Grid Portfolio -->
+        <div class="portfolio-grid" id="portfolio">
+            <!-- Colonne gauche -->
+            <div class="left-column">
+                <div class="project-card">
+                    <a href="bientot.html" class="more-text1">MORE</a>
+                </div>
+                <div class="project-card">
+                    <a href="bientot.html" class="more-text2">MORE</a>
+                </div>
+                <div class="project-card small"></div>
+            </div>
+
+            <!-- Colonne droite -->
+            <div class="right-column">
+                <div class="top-section">
+                    <div class="small-circle"></div>
+                </div>
+                <div class="project-card large">
+                    <a href="bientot.html" class="more-text3">MORE</a>
+                </div>
+                <div class="project-card medium">
+                    <a href="bientot.html" class="more-text4">MORE</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Navigation bas -->
+        <nav class="navbar">
+            <a href="#accueil">ACCUEIL</a>
+            <a href="#portfolio">PORTFOLIO</a>
+            <div class="logo"></div>
+            <a href="contact.html">CONTACT</a>
+            <a href="#" id="darkBtn2" onclick="toggleDark()">DARK</a>
+        </nav>
+    </div>
+
+    <script>
+        function toggleDark() {
+            const body = document.body;
+            const container = document.querySelector('.container');
+            const btn1 = document.getElementById('darkBtn');
+            const btn2 = document.getElementById('darkBtn2');
+            
+            if (container.style.backgroundImage.includes('BackgroundDark.jpg')) {
+                // Retour au mode clair
+                body.style.backgroundImage = "url('image/BackgroundLight.jpg')";
+                container.style.backgroundImage = "url('image/BackgroundLight.jpg')";
+                btn1.textContent = 'DARK';
+                btn2.textContent = 'DARK';
+            } else {
+                // Passer en mode sombre
+                body.style.backgroundImage = "url('image/BackgroundDark.jpg')";
+                container.style.backgroundImage = "url('image/BackgroundDark.jpg')";
+                btn1.textContent = 'LIGHT';
+                btn2.textContent = 'LIGHT';
+            }
+        }
+    </script>
+</body>
+</html>

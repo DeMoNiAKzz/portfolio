@@ -1,0 +1,77 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url('image/BackgroundLight.jpg');
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 60px;
+}
+
+.coming-soon-container {
+    background-image: url('image/BackgroundLight.jpg');
+    filter: saturate(1.2) contrast(1.1);
+    width: 100%;
+    max-width: 1200px;
+    border: 9px solid #000;
+    border-radius: 60px;
+    padding: 120px 45px;
+    background-color: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+    text-align: center;
+}
+
+.coming-soon-title {
+    font-size: 120px;
+    font-weight: 600;
+    color: #000;
+    letter-spacing: 3px;
+}
+
+.back-home {
+    display: inline-block;
+    text-decoration: none;
+    color: #000;
+    font-size: 33px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    padding: 30px 60px;
+    border: 6px solid #000;
+    border-radius: 45px;
+    background-color: #ffffff;
+    transition: all 0.3s ease;
+}
+
+.back-home:hover {
+    background-color: #000;
+    color: #fff;
+    transform: scale(1.05);
+}
+
+/* Responsive */
+@media (max-width: 500px) {
+    .coming-soon-container {
+        max-width: 100%;
+        padding: 60px 30px;
+    }
+    
+    .coming-soon-title {
+        font-size: 60px;
+    }
+    
+    .back-home {
+        font-size: 27px;
+        padding: 20px 40px;
+    }
+}
